@@ -1,2 +1,2 @@
 - [[Home Page|Home Page]]
-- [[First Goal: Sample Game| ]]
+- [[First Goal: Sample Game| First Goal: Sample Game Snakes]]
