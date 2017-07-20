@@ -1,6 +1,10 @@
-## Disclaimer
 Welcome to the vulkan_engine_cpp wiki!
-Currently everything is in the form of a prototype.
+
+***
+
+**Big Red Disclaimer:** Currently everything is in the form of a prototype.
+
+***
 
 ## Goal
 The first goal of this new engine is to make a sample game run.
