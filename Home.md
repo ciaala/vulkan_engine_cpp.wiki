@@ -1,4 +1,3 @@
-# Welcome
 Welcome to the vulkan_engine_cpp wiki!
 
 Currently everything is in the form of a prototype.
