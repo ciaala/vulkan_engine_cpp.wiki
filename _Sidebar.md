@@ -1,2 +1,2 @@
-- Home Page
-- First Goal: Sample Game
+- [[Home Page|Home Page]]
+- [[First Goal: Sample Game| ]]
