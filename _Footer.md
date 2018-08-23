@@ -1,3 +1,3 @@
 **Big Bold Disclaimer:**
 
-**Currently everything is in the form of a prototype.**
+**Everything is currently in the form of a prototype.**
